@@ -13,6 +13,7 @@ import {
 import type { Prompt } from "@/lib/types";
 import { formatRelativeDate } from "@/lib/api";
 import { Avatar } from "@/components/Avatar";
+import { PromptPreview } from "@/components/PromptPreview";
 
 interface PromptCardProps {
   prompt: Prompt;
@@ -116,9 +117,9 @@ export function PromptCard({
           )}
         </Link>
 
-        <pre className="mt-3.5 h-24 overflow-hidden rounded-lg border border-[#E5D9CC] bg-[#F7F0E7] p-3 font-mono text-xs text-[#1F1815] leading-relaxed whitespace-pre-wrap">
-          {prompt.content}
-        </pre>
+        <div className="mt-3.5 h-24 overflow-hidden rounded-lg border border-[#E5D9CC] bg-[#F7F0E7] p-3">
+          <PromptPreview content={prompt.content} />
+        </div>
       </div>
 
       <div className="mt-4 flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-[#E5D9CC]">
