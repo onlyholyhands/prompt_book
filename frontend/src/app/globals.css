@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #faf5ef;
+  --bg-sidebar: #f3eae0;
+  --bg-surface: #fffdf9;
+  --bg-subtle: #f7f0e7;
+  --border-warm: #e5d9cc;
+  --text-primary: #1f1815;
+  --text-muted: #6e5f56;
+  --accent-chili: #c83e26;
+  --accent-chili-hover: #ac311b;
+}
+
+@theme inline {
+  --color-background: var(--bg-cream);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--bg-cream);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
